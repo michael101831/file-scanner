@@ -1,0 +1,15 @@
+{
+  "name": "file-scanner",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local heuristic scanner for downloaded files",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n server,client -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run start --prefix server",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
