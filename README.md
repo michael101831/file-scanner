@@ -18,6 +18,13 @@ npm run dev
 
 Optional: set `GITHUB_TOKEN` if you need a higher GitHub API rate limit or access to a private repository.
 
+## Live site
+
+- App: https://file-scanner-fb.web.app
+- GitHub: https://github.com/michael101831/file-scanner
+
+The live site hosts the React app on Firebase Hosting and runs the scan API as a Cloud Function.
+
 ## What it checks
 
 - SHA-256 / SHA-1 / MD5 hashes
